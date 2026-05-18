@@ -1,0 +1,74 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+## User-specific files
+*.DS_Store
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+build/
+Build/
+build-results/
+
+# Visual Studio 2019 cache/options directory
+.vs/
+# Visual Studio 2017 cache/options directory
+.vscode/
+# Rider
+.idea/
+
+# Tmp
+/tmp/
+/temp/
+
+# Dotnet local tools
+.store/
+
+# EF Core
+# Migrations should be committed, but if you want to ignore them, uncomment the following line
+# /Migrations/
+
+# Test results
+/TestResults/
+/coverage/
+
+# Publish output
+/publish/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+# Uncomment if you are using a solution-level packages folder
+#packages/
+
+# Windows thumbnail cache files
+Thumbs.db
+
+# Dotnet-ef tool
+/dotnet-ef/
+
+# Environment files
+appsettings.Development.json
+appsettings.local.json
+secrets.json
+.env
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Zip files
+*.zip
