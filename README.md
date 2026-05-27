@@ -1,4 +1,4 @@
-# Smart Proposals API (.NET 9)
+# Smart Proposals API (.NET 10)
 
 A minimal Web API built with .NET 9 providing authentication endpoints for the Smart Proposals application.
 
